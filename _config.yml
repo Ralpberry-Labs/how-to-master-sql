@@ -1,0 +1,6 @@
+title: "How to Master SQL: The Complete 2027 Roadmap for SQL and Databases"
+description: "How to master SQL and databases in 2027: a free staged roadmap from SELECT to window functions, schema design, indexing, EXPLAIN, transactions and PostgreSQL in production, with the best free practice sites, projects and SQL interview prep."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
